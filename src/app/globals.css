@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-serif: var(--font-libre-baskerville), Georgia, "Times New Roman", serif;
+}
+
+@theme {
+  --color-bg: #000;
+  --color-fg: #fff;
+  --color-muted: rgb(255 255 255 / 0.6);
+  --color-line: rgb(255 255 255 / 0.2);
+
+  --spacing-gutter: clamp(16px, 5vw, 64px);
+  --spacing-nav: 76px;
+  --container-page: 1040px;
+  --container-narrow: 760px;
+
+  --ease-soft: cubic-bezier(0.2, 0.7, 0.1, 1);
+
+  --animate-reveal: reveal 0.9s var(--ease-soft) var(--d, 0s) both;
+  @keyframes reveal {
+    from {
+      opacity: 0;
+      transform: translateY(16px);
+    }
+  }
+}
+
+@layer base {
+  html {
+    background: var(--color-bg);
+  }
+  body {
+    @apply bg-bg font-serif text-base leading-[1.8] text-fg antialiased;
+    overflow-x: hidden;
+  }
+  a {
+    color: inherit;
+  }
+  ::selection {
+    @apply bg-fg text-bg;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply leading-tight font-bold tracking-[0.04em];
+  }
+}
+
+/* Square bullet for the events list */
+@utility marker-square {
+  & li::marker {
+    content: "■";
+    font-size: 0.55em;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
