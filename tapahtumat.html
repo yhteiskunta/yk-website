@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tapahtumat – Akateeminen yhteiskunta ry</title>
+  <meta name="description" content="Akateemisen yhteiskunnan tapahtumat: UV-bileet, Ferrasitsit, Naulapeliturnaus, Kaliasturnaus, YK Wappu Open Air ja muuta.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav">
+    <a href="index.html" class="nav__brand" aria-label="Etusivu">
+      <span class="logo-mark logo-mark--sm" role="img" aria-label="Akateemisen yhteiskunnan tunnus"></span>
+    </a>
+    <button class="nav__toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Avaa valikko">
+      <span></span><span></span>
+    </button>
+    <nav class="nav__links" id="nav-links">
+      <a href="index.html">Etusivu</a>
+      <a href="tapahtumat.html" aria-current="page">Tapahtumat</a>
+      <a href="toimijat.html">Toimijat</a>
+    </nav>
+  </header>
+
+  <main class="page page--narrow">
+    <h1 class="title reveal">Tapahtumat</h1>
+
+    <p class="reveal" style="--d:.1s">
+      Järjestämme vuosittain useita tapahtumia niin omin voimin kuin yhdessä
+      muiden turkulaisten opiskelijajärjestöjen kanssa.
+    </p>
+
+    <blockquote class="note reveal" style="--d:.15s">
+      Jos olet kiinnostunut yhteistyöstä, ota meihin huoletta yhteyttä sähköpostitse
+      <a href="mailto:yhteiskunta@gmail.com">yhteiskunta@gmail.com</a>.
+    </blockquote>
+
+    <h2 class="subtitle reveal" style="--d:.2s">Tapahtumamme</h2>
+    <ul class="events reveal" style="--d:.25s">
+      <li>UV-bileet Q-talolla</li>
+      <li>Ferrasitsit</li>
+      <li>Naulapeliturnaus</li>
+      <li>Kaliasturnaus</li>
+      <li>YK Wappu Open Air</li>
+      <li>…sekä muuta!</li>
+    </ul>
+
+    <p class="reveal" style="--d:.3s">
+      Lisää tapahtumistamme ja toiminnastamme löydät
+      <a href="https://www.instagram.com/akateeminen_yhteiskunta/" target="_blank" rel="noopener">Instagramistamme</a>.
+    </p>
+  </main>
+
+  <footer class="footer">
+    <p class="footer__name">Akateeminen yhteiskunta ry</p>
+    <a class="footer__social" href="https://www.instagram.com/akateeminen_yhteiskunta/" target="_blank" rel="noopener" aria-label="Akateeminen yhteiskunta Instagramissa">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg>
+    </a>
+    <p class="footer__meta">© <span class="year"></span> Akateeminen yhteiskunta ry</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

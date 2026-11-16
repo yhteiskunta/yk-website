@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Akateeminen yhteiskunta ry</title>
+  <meta name="description" content="Akateeminen yhteiskunta ry edistää opiskelijoiden yhteisöllisyyttä sekä vaalii ja kehittää opiskelijakulttuuria ja akateemisia perinteitä Turussa.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="page--home">
+  <header class="nav">
+    <a href="index.html" class="nav__brand" aria-label="Etusivu">
+      <span class="logo-mark logo-mark--sm" role="img" aria-label="Akateemisen yhteiskunnan tunnus"></span>
+    </a>
+    <button class="nav__toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Avaa valikko">
+      <span></span><span></span>
+    </button>
+    <nav class="nav__links" id="nav-links">
+      <a href="index.html" aria-current="page">Etusivu</a>
+      <a href="tapahtumat.html">Tapahtumat</a>
+      <a href="toimijat.html">Toimijat</a>
+    </nav>
+  </header>
+
+  <main class="hero">
+    <span class="logo-mark logo-mark--hero reveal" role="img" aria-label="Akateemisen yhteiskunnan tunnus: narrinhattu, miekka ja kirjaimet Y ja K"></span>
+    <h1 class="hero__title reveal" style="--d:.15s">Akateeminen yhteiskunta ry</h1>
+    <div class="hero__intro reveal" style="--d:.3s">
+      <p>Akateeminen yhteiskunta ry on Turun yliopiston ylioppilaskunnan (TYY) alainen järjestö.</p>
+      <p class="muted">
+        Yhdistyksen tarkoituksena on edistää opiskelijoiden yhteisöllisyyttä ja vaalia ja
+        kehittää opiskelijakulttuuria ja akateemisia perinteitä Turussa.
+      </p>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p class="footer__name">Akateeminen yhteiskunta ry</p>
+    <a class="footer__social" href="https://www.instagram.com/akateeminen_yhteiskunta/" target="_blank" rel="noopener" aria-label="Akateeminen yhteiskunta Instagramissa">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg>
+    </a>
+    <p class="footer__meta">© <span class="year"></span> Akateeminen yhteiskunta ry</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
