@@ -6,10 +6,10 @@ export default function Home() {
     <section className="flex flex-col items-center justify-center px-gutter pt-10 pb-20 text-center">
       <Reveal>
         <Image
-          src="/logo.png"
+          src="/logo.svg"
           alt="Akateemisen yhteiskunnan tunnus: narrinhattu, miekka ja kirjaimet Y ja K"
-          width={828}
-          height={1216}
+          width={704}
+          height={1000}
           priority
           className="h-[clamp(220px,44vh,420px)] w-auto"
         />

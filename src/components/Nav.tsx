@@ -14,7 +14,6 @@ const links = [
 export default function Nav() {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
-  const isHome = pathname === "/";
 
   useEffect(() => {
     document.body.style.overflow = open ? "hidden" : "";
@@ -26,18 +25,18 @@ export default function Nav() {
 
   return (
     <header className="sticky top-0 z-50 flex h-nav items-center justify-end bg-black/90 px-gutter md:justify-center">
-      {/* The big logo is already on the home page */}
       <Link
         href="/"
         aria-label="Etusivu"
-        className={`absolute top-1/2 left-gutter flex -translate-y-1/2 ${isHome ? "invisible" : ""}`}
+        className="absolute top-1/2 left-gutter z-10 flex -translate-y-1/2"
       >
         <Image
-          src="/logo.png"
+          src="/logo.svg"
           alt="Akateemisen yhteiskunnan tunnus"
-          width={828}
-          height={1216}
-          className="h-9 w-auto"
+          width={704}
+          height={1000}
+          priority
+          className="h-11 w-auto"
         />
       </Link>
 
