@@ -6,8 +6,6 @@ export const metadata: Metadata = {
   description: "Akateeminen yhteiskunta ry:n jäsenrekisterin tietosuojaseloste.",
 };
 
-const link = "no-underline border-b border-muted hover:border-fg";
-
 const sections: { title: string; body: ReactNode }[] = [
   {
     title: "Rekisterinpitäjä",
@@ -19,17 +17,10 @@ const sections: { title: string; body: ReactNode }[] = [
       <>
         <p>Rekisteristä vastaa Yhdistyksen hallituksen puheenjohtaja sekä varapuheenjohtaja.</p>
         <p>
-          Hallituksen puheenjohtajan tavoitat osoitteesta{" "}
-          <a href="mailto:kane.sova@gmail.com" className={link}>
-            kane.sova@gmail.com
-          </a>
-          .
+          {/* Plain text with [ät] instead of @ (and no mailto:) to keep spam bots away */}
+          Hallituksen puheenjohtajan tavoitat osoitteesta kane.sova[ät]gmail.com.
           <br />
-          Hallituksen varapuheenjohtajan tavoitat osoitteesta{" "}
-          <a href="mailto:aaron.e.aaltonen@utu.fi" className={link}>
-            aaron.e.aaltonen@utu.fi
-          </a>
-          .
+          Hallituksen varapuheenjohtajan tavoitat osoitteesta aaron.e.aaltonen[ät]utu.fi.
         </p>
       </>
     ),
