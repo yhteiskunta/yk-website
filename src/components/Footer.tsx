@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { INSTAGRAM_URL } from "@/lib/site";
 import Year from "./Year";
 
@@ -28,6 +29,13 @@ export default function Footer() {
       </a>
       <p className="mt-5 text-[0.8rem] text-muted">
         © <Year /> Akateeminen yhteiskunta ry
+        <span aria-hidden="true"> · </span>
+        <Link
+          href="/tietosuojaseloste"
+          className="border-b border-transparent no-underline transition-colors duration-300 hover:border-muted hover:text-fg"
+        >
+          Tietosuojaseloste
+        </Link>
       </p>
     </footer>
   );
