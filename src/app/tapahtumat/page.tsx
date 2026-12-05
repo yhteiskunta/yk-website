@@ -9,11 +9,12 @@ export const metadata: Metadata = {
 };
 
 const events = [
-  "UV-bileet Q-talolla",
   "Ferrasitsit",
   "Naulapeliturnaus",
   "Kaliasturnaus",
   "YK Wappu Open Air",
+  "Halvan Kaljan -approt",
+  "UV-bileet Q-talolla",
   "…sekä muuta!",
 ];
 
