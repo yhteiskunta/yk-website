@@ -58,6 +58,12 @@ const sections: { title: string; body: ReactNode }[] = [
           <li>Jäsenyyden kesto;</li>
           <li>Sähköisen viestinnän tunnistetiedot.</li>
         </ul>
+        <p>
+          Tapahtumien järjestämisen yhteydessä kerättävät tiedot kerätään tapahtumailmoittautumisen
+          yhteydessä ja poistetaan heti, kun niiden säilyttäminen ei ole tapahtuman järjestämiseksi
+          tarpeen. Maksullisten tapahtumien yhteydessä tiedot poistetaan, kun tapahtumien maksut on
+          osallistujien toimesta suoritettu.
+        </p>
       </>
     ),
   },
