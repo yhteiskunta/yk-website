@@ -31,10 +31,10 @@ export default function Nav() {
         className="absolute top-1/2 left-gutter z-10 flex -translate-y-1/2"
       >
         <Image
-          src="/logo.svg"
+          src="/logo.png"
           alt="Akateemisen yhteiskunnan tunnus"
-          width={704}
-          height={1000}
+          width={474}
+          height={632}
           priority
           className="h-11 w-auto"
         />
